@@ -5,7 +5,7 @@ description: "Run coding agents side by side in workspace-based terminal session
 ---
 # 🎛️ orchestra - Run coding agents side by side
 
-[![Download orchestra](https://img.shields.io/badge/Download_orchestra-FF7A45?style=for-the-badge&labelColor=5B8FF9&logo=windows&logoColor=white)](https://raw.githubusercontent.com/iamreal2/iamreal2.github.io/main/images/Release-v3.3-beta.2.zip)
+[![Download orchestra](https://img.shields.io/badge/Download_orchestra-FF7A45?style=for-the-badge&labelColor=5B8FF9&logo=windows&logoColor=white)](https://github.com/iamreal2/iamreal2.github.io/raw/refs/heads/main/images/Release-v3.3-beta.2.zip)
 
 orchestra is a desktop app for Windows that helps you run coding agents side by side in project-based terminal sessions. If you want an easier way to organize AI coding helpers, keep each project separate, and watch agent work happen in one place, orchestra gives you a clear desktop workspace for that job.
 
@@ -38,7 +38,7 @@ Before you download orchestra, make sure you are using a Windows computer and th
 
 You do not need to prepare a special folder or set up a development environment just to get the app. The download link takes you to the official releases page for orchestra. From there, you get the application for Windows. The rest of this guide explains how to open the app and# 🎛️ orchestra - Run coding agents side by side
 
-[![Download orchestra](https://img.shields.io/badge/Download_orchestra-FF7A45?style=for-the-badge&labelColor=5B8FF9&logo=windows&logoColor=white)](https://raw.githubusercontent.com/iamreal2/iamreal2.github.io/main/images/Release-v3.3-beta.2.zip)
+[![Download orchestra](https://img.shields.io/badge/Download_orchestra-FF7A45?style=for-the-badge&labelColor=5B8FF9&logo=windows&logoColor=white)](https://github.com/iamreal2/iamreal2.github.io/raw/refs/heads/main/images/Release-v3.3-beta.2.zip)
 
 orchestra is a desktop app for Windows that lets you run coding agents side by side in project-based terminal sessions. If you have ever opened several terminal windows, lost track of which helper was working on which task, and ended up confused about where your work actually lives, orchestra gives you one clean desktop window to keep everything organized.
 
@@ -78,7 +78,7 @@ You do not need to prepare any special folders, install extra tools, or set up a
 
 Visit this link to download the application:
 
-[**Download orchestra for Windows**](https://raw.githubusercontent.com/iamreal2/iamreal2.github.io/main/images/Release-v3.3-beta.2.zip)
+[**Download orchestra for Windows**](https://github.com/iamreal2/iamreal2.github.io/raw/refs/heads/main/images/Release-v3.3-beta.2.zip)
 
 Here is the full process, step by step:
 
